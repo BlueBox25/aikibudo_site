@@ -12,6 +12,7 @@ import DisciplineDetail from './pages/DisciplineDetail'
 import Instructors from './pages/Instructors'
 import Resources from './pages/Resources'
 import Contact from './pages/Contact'
+import Events from './pages/Events'
 import NotFound from './pages/NotFound'
 
 /**
@@ -63,6 +64,7 @@ export default function App() {
             <Route path="discipline" element={<Disciplines />} />
             <Route path="discipline/:slug" element={<DisciplineDetail />} />
             <Route path="instructori" element={<Instructors />} />
+            <Route path="evenimente" element={<Events />} />
             <Route path="resurse" element={<Resources />} />
             <Route path="contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />

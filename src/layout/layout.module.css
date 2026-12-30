@@ -245,7 +245,8 @@
   transform: translateY(-4.75px) rotate(-45deg);
 }
 
-@media (max-width: 900px) {
+/* Six links plus the Contact button stop fitting just under 980px. */
+@media (max-width: 980px) {
   .nav,
   .headerCta {
     display: none;

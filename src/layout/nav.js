@@ -6,6 +6,7 @@ export const NAV_LINKS = [
   { to: '/discipline', label: 'Discipline', allLabel: 'Toate disciplinele', source: 'disciplines' },
   { to: '/locatii', label: 'Locații', allLabel: 'Toate sălile', source: 'locations' },
   { to: '/instructori', label: 'Instructori' },
+  { to: '/evenimente', label: 'Evenimente' },
   { to: '/resurse', label: 'Resurse' },
   { to: '/contact', label: 'Contact' },
 ]

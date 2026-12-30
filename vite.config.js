@@ -161,4 +161,14 @@ function staticSeo() {
 // deci nu mai există niciun proxy către un API.
 export default defineConfig({
   plugins: [react(), contentWriter(), staticSeo()],
+  // Doar local: CORS-ul bucket-ului S3 nu acceptă localhost.
+  server: {
+    proxy: {
+      '/date/evenimente.json': {
+        target: 'https://aikido-bucuresti-evenimente.s3.eu-central-1.amazonaws.com',
+        changeOrigin: true,
+        rewrite: () => '/aikibudo-events.json',
+      },
+    },
+  },
 })

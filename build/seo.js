@@ -218,6 +218,15 @@ export function routesFor(content) {
       `<li><strong>${esc(i.displayName ?? i.name)}</strong> — ${esc(i.specialty ?? '')} ${esc((i.ranks ?? []).join('; '))}</li>`).join('')}</ul>`,
   })
 
+  // Events load in the browser, so the static copy stays generic on purpose.
+  routes.push({
+    path: '/evenimente',
+    title: `Evenimente — seminarii și tabere — ${site.name}`,
+    description: clamp(`Calendarul ${site.name}: seminarii, stagii și tabere de arte marțiale, naționale și internaționale.`),
+    graph: [breadcrumb([['Acasă', '/'], ['Evenimente', '/evenimente']])],
+    body: `<h1>Evenimente</h1>${p(`Seminarii, stagii și tabere la care participă ${site.name}.`)}`,
+  })
+
   routes.push({
     path: '/contact',
     title: `Contact — ${site.name}`,
