@@ -183,3 +183,14 @@ ol {
 section[id] {
   scroll-margin-top: 5.5rem;
 }
+
+/* The text in the built HTML, visible only until the app mounts (build/seo.js). */
+.static-copy {
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding: 2rem var(--gutter);
+  overflow-wrap: anywhere;
+}
+.static-copy :is(h1, h2, p, ul) {
+  margin-bottom: 1rem;
+}

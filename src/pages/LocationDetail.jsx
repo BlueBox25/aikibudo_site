@@ -70,6 +70,12 @@ export default function LocationDetail() {
               <span className={styles.metaLabel}>Adresă</span>
               <span className={styles.metaValue}>{location.address}</span>
             </div>
+            {location.nearby && (
+              <div className={styles.metaItem}>
+                <span className={styles.metaLabel}>Aproape de</span>
+                <span className={styles.metaValue}>{location.nearby}</span>
+              </div>
+            )}
             {location.founded && (
               <div className={styles.metaItem}>
                 <span className={styles.metaLabel}>Înființat</span>

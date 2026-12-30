@@ -41,9 +41,9 @@ function Gate({ children }) {
   return children
 }
 
-export default function App() {
+export default function App({ initial }) {
   return (
-    <ContentProvider>
+    <ContentProvider initial={initial}>
       <Gate>
         <Routes>
           {AdminPage && (

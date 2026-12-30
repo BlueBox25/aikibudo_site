@@ -141,6 +141,7 @@
       "kicker": "Un spațiu dedicat pasiunii tale pentru arte marțiale",
       "address": "Str. Nicolae G. Caramfil nr. 49, etaj 3",
       "addressShort": "Nicolae Caramfil 49",
+      "nearby": "Aviației, Floreasca și Aurel Vlaicu",
       "coords": {
         "lat": 44.4823054,
         "lng": 26.091985
@@ -191,6 +192,7 @@
       "kicker": "Un spațiu dedicat pasiunii tale pentru Aikido",
       "address": "Complexul Sportiv Național \"Lia Manoliu\", Str. Maior Ion Coravu 34/36 (intrarea prin Str. Maior Coravu)",
       "addressShort": "Complex Sportiv Lia Manoliu",
+      "nearby": "Vatra Luminoasă, Iancului și Piața Muncii",
       "coords": {
         "lat": 44.4359959,
         "lng": 26.1467955
@@ -224,7 +226,7 @@
           "whatsapp": false
         },
         {
-          "name": "Sensei Ion Ion Alexandru",
+          "name": "Sensei Ion-Alexandru Ion",
           "number": "0773 397 078",
           "whatsapp": true
         }
@@ -237,6 +239,7 @@
       "kicker": "Dojo-ul de aikido pentru copii",
       "address": "Citadella Titan, Strada Colonel Iosif Albu nr. 88, București 032531 (în spate la Auchan Titan)",
       "addressShort": "Citadella Titan, Col. Iosif Albu 88",
+      "nearby": "Titan și 1 Decembrie 1918",
       "coords": {
         "lat": 44.4200728,
         "lng": 26.1814528
